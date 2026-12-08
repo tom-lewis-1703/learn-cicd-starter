@@ -1,4 +1,5 @@
 ![Test status](https://github.com/tom-lewis-1703/learn-cicd-starter/actions/workflows/ci.yml/badge.svg)
+![Style status](https://github.com/tom-lewis-1703/learn-cicd-starter/actions/workflows/style.yml/badge.svg)
 
 # learn-cicd-starter (Notely)
 
