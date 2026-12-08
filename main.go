@@ -95,6 +95,6 @@ func main() {
 		ReadHeaderTimeout: 5 * time.Second,
 	}
 
-	log.Printf("Serving on port: %q\n", port)
+	log.Println("Serving HTTP server")
 	log.Fatal(srv.ListenAndServe())
 }
